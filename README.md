@@ -37,4 +37,4 @@ If you encounter any problems or have suggestions, please open an issue on the p
 
 ## License
 This utility is released under the MIT License. See the `LICENSE` file in the repository for full terms.
-                
+                 
